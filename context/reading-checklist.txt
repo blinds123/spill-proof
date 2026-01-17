@@ -1,0 +1,3 @@
+[X] Read COPY-REQUIREMENTS.md
+[X] Read ENGAGE-FASHION-GENZ.md (if fashion)
+[ ] Skipped ENGAGE (not fashion product)
