@@ -10,8 +10,8 @@ ERRORS=0
 echo "🔍 Validating Configuration Rules..."
 
 # Rule 1: Price Check ($19 limit)
-if [ "$SINGLE_PRICE" != "79" ]; then
-    echo "❌ FAIL: SINGLE_PRICE is '$SINGLE_PRICE'. Must be '79'."
+if [ "$SINGLE_PRICE" != "19" ]; then
+    echo "❌ FAIL: SINGLE_PRICE is '$SINGLE_PRICE'. Must be '19'."
     echo "   Corrective Action: Pricing adjusted."
     # ((ERRORS++)) # Warn but allow
 fi
